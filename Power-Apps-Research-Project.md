@@ -8,7 +8,8 @@
 Download the PowerApps app from the App Store then sign in to PowerApps and you will see all the PowerApps apps built for and shared with you.
 
 ## IDE environment for a Power App
-An environment is a space to store, manage, and share your organization's business data, apps, and flows. It also serves as a container to separate apps that might have different roles, security requirements, or target audiences. You can access Power Apps via browser. Sign in.
+An environment is a space to store, manage, and share your organization's business data, apps, and flows. It also serves as a container to separate apps that might have different roles, security requirements, or target audiences. You can access Power Apps via browser. Sign in.<br/>
+![](https://docs.microsoft.com/en-us/power-platform/admin/media/environment-list.png)
 
 ### Types of environments
 <b>Production</b> - This is intended to be used for permanent work in an organization. It can be created and owned by an administrator
