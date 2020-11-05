@@ -1,5 +1,3 @@
-# Power Apps Research Project
-
 ## Table of Content
 1. Downloading PowerApps to a mobile phone
 2. IDE environment for a Power App
