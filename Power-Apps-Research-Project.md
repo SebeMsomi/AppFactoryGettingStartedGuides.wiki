@@ -18,13 +18,25 @@ An environment is a space to store, manage, and share your organization's busine
 <b>Developer</b> - Developer environments are created by users who have the Community Plan license. They're special environments intended only for use by the owner, and they can't be shared with other users
 
 ## Database Connection Configuration
-Once signed in, go to “Connections” under the “Manage” section in the left navigation menu. 
+Once signed in, go to “Connections” under the “Manage” section in the left navigation menu.
+
+![Connection](https://pwrappscdn.azureedge.net/mediahandler/blog/media/PowerApps/blog/efd41374-fc87-4a60-a20d-745080da78ee.png)
+
 Click or tap on “New connection” on the top right,
+
+![](https://pwrappscdn.azureedge.net/mediahandler/blog/media/PowerApps/blog/5d6f1aa5-4a25-4530-8621-19c4eb4e362a.png)<br/>
 And select “SQL Server” connector.
+
+![](https://pwrappscdn.azureedge.net/mediahandler/blog/media/PowerApps/blog/28efbbcd-79cd-4024-a02d-01c4fc360430.png)
+
 Select “Connect using on-premises data gateway” option to connect to your database on-premises.
  
 Provide server name, database name, authentication type, user name and password. 
 
 SQL Server connector supports using service accounts and we recommend you use a service account. 
 
-You can then share this connection with other users who use the app, and this way users of the app don't need to be granted permissions at the database.
+You can then share this connection with other users who use the app, and this way users of the app don't need to be granted permissions at the database.<br/>
+![](https://pwrappscdn.azureedge.net/mediahandler/blog/media/PowerApps/blog/aef992c3-3ab9-468b-94bb-7babb4daf53a.png)
+
+## Displaying data to a Power App
+
