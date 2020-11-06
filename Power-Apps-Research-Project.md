@@ -40,4 +40,21 @@ You can then share this connection with other users who use the app, and this wa
 ![](https://pwrappscdn.azureedge.net/mediahandler/blog/media/PowerApps/blog/aef992c3-3ab9-468b-94bb-7babb4daf53a.png)
 
 ## Displaying data to a Power App
+The detail screen is normally for displaying data on Power Apps. However, there are some control that display data such as forms, gallery and etc
+
+## Let's Build an App with Microsoft PowerApps 
+Sign in for Power Apps.<br>
+The simplest way to build a PowerApps app is to start from the data source.<br><br>
+### To build app with MS PowerApps <br>
+Step 1: Select your environment <br>
+Step 2: Select PowerApps Application Type<br>
+Step 3: Select storage Type <br>
+Connect app to an online or on premises data source<br>
+
+### <b>The first, simple app I created</b>
+<a href = "https://apps.powerapps.com/play/9a48be22-62e1-4cba-92ad-a8b5fa9ebb12?tenantId=d63618bb-c84a-4ab2-aae8-2b5d8b091ec5&source=portal&screenColor=rgba(105%2C%20180%2C%2069%2C%201)"> Ticket</a>
+
+`LookUp(RenameColumns(colDates,"ID","DateId"),And(Title=varUser.userPrincipalName,Date=DisplayDate)).DateId`<br>
+Filter( Table, Formula1 [, Formula2, ... ] ) e.g. `Filter( IceCream, OnOrder > 0 )`
+
 
