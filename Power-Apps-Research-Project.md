@@ -54,15 +54,22 @@ Connect app to an online or on premises data source<br>
 ### <b>The first, simple app I created</b>
 <a href = "https://apps.powerapps.com/play/9a48be22-62e1-4cba-92ad-a8b5fa9ebb12?tenantId=d63618bb-c84a-4ab2-aae8-2b5d8b091ec5&source=portal&screenColor=rgba(105%2C%20180%2C%2069%2C%201)"> Ticket</a>
 
-The steps I undertook when I created the <b>Ticket</b> App<br>
+These are the steps I took when I created the <b>Ticket</b> App<br>
 Follow the steps to add Excel as an data source in PowerApps<br>
 Step 1 Create an Excel file.<br>
+![](https://csharpcorner-mindcrackerinc.netdna-ssl.com/article/how-to-add-excel-data-source-in-microsoft-powerapps/Images/image001.jpg)<br>
 Step 2 We convert the data into Table.<br>
+![](https://csharpcorner-mindcrackerinc.netdna-ssl.com/article/how-to-add-excel-data-source-in-microsoft-powerapps/Images/image002.jpg)<br>
 Step 3 Log in to the PowerApps.<br>
 Step 4 Create a New App in PowerApp.<br>
 Step 5 Choose the blank App.<br>
+![](https://csharpcorner-mindcrackerinc.netdna-ssl.com/article/how-to-add-excel-data-source-in-microsoft-powerapps/Images/image007.jpg)<br>
 Step 6 Designing the App.<br>
 Click on the Add Data Source.<br>
+![](https://csharpcorner-mindcrackerinc.netdna-ssl.com/article/how-to-add-excel-data-source-in-microsoft-powerapps/Images/image009.jpg)<br>
+Step 8 Choose the Connection<br>
+I uploaded the Excel file on OneDrive and then used OneDrive for Business <br>
+Step 9 Adding the Table Name<br>
 
 `LookUp(RenameColumns(colDates,"ID","DateId"),And(Title=varUser.userPrincipalName,Date=DisplayDate)).DateId`<br>
 Filter( Table, Formula1 [, Formula2, ... ] ) e.g. `Filter( IceCream, OnOrder > 0 )`
