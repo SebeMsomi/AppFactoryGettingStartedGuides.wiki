@@ -74,4 +74,5 @@ Step 9 Adding the Table Name<br>
 `LookUp(RenameColumns(colDates,"ID","DateId"),And(Title=varUser.userPrincipalName,Date=DisplayDate)).DateId`<br>
 Filter( Table, Formula1 [, Formula2, ... ] ) e.g. `Filter( IceCream, OnOrder > 0 )`
 
-
+## Exercise
+Create a basic application in Microsoft PowerApps where data source is MS Excel stored in OneDrive for Business. Show all the steps you'll you take
