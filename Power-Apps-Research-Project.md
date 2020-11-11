@@ -45,8 +45,8 @@ The detail screen is normally for displaying data on Power Apps. However, there 
 ## Let's Build an App with Microsoft PowerApps 
 Sign in for Power Apps on the link provided below.<br>
 https://powerapps.microsoft.com/en-us/<br><br>
-The simplest way to build a PowerApps app is to start from the data source.<br><br>
 ### To build app with MS PowerApps <br>
+The simplest way to build a PowerApps app is to start from the data source.<br>
 Step 1: Select your environment <br>
 Step 2: Select PowerApps Application Type<br>
 Step 3: Select storage Type <br>
