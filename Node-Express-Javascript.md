@@ -28,4 +28,21 @@ Save the file on your computer: C:\Users\Your Name\myfirst.js
 ### Command Line Interface
 Node.js files must be initiated in the "Command Line Interface" program of your computer.<br>
 Navigate to the folder that contains the file "myfirst.js", the command line interface window should look something like this:<br>
-C:\Users\Your Name>_
+C:\Users\Your Name>_<br>
+
+The file you have just created must be initiated by Node.js before any action can take place.
+
+Start your command line interface, write node myfirst.js and hit enter:<br>
+C:\Users\Your Name>node myfirst.js<br>
+
+### Node.js HTTP Module
+Node.js has a built-in module called HTTP, which allows Node.js to transfer data over the Hyper Text Transfer Protocol (HTTP).
+
+To include the HTTP module, use the require() method:<br>
+`var http = require('http');
+
+//create a server object:<br>
+http.createServer(function (req, res) {<br>
+  res.write('Hello World!'); //write a response to the client<br>
+  res.end(); //end the response<br>
+}).listen(8080); //the server object listens on port 8080`
