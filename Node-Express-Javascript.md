@@ -13,3 +13,19 @@ An overview of what makes the Express web framework special. I'll outline the ma
 ## Node.js Get Started
 ### Download Node.js
 The official Node.js website has installation instructions for Node.js: https://nodejs.org
+<br>
+
+Create a Node.js file named "myfirst.js", and add the following code:<br>
+`var http = require('http');<br>
+
+http.createServer(function (req, res) {<br>
+  res.writeHead(200, {'Content-Type': 'text/html'});<br>
+  res.end('Hello World!');<br>
+}).listen(8080);`
+<br>
+
+Save the file on your computer: C:\Users\Your Name\myfirst.js
+### Command Line Interface
+Node.js files must be initiated in the "Command Line Interface" program of your computer.<br>
+Navigate to the folder that contains the file "myfirst.js", the command line interface window should look something like this:<br>
+C:\Users\Your Name>_
