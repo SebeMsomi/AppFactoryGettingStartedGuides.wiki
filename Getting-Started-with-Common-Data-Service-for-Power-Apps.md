@@ -20,3 +20,25 @@ You can extract data from CDS in many different ways, including:<br>
 * Power BI, Get data from Common Data Services<br>
 * Other services<br>
 ![](https://i2.wp.com/radacad.com/wp-content/uploads/2019/11/2019-11-15_12h20_39.png?resize=768%2C236&ssl=1)
+
+# Common Data Service Setup Procedures
+1. Sign in on PowerApps<br>
+2. Create a New CDS Environment, click Environments > New Environment.<br>
+ ![](https://v8k3f3n4.rocketcdn.me/wp-content/uploads/2018/06/061118_1544_CommonDataS3.png)<br>
+3. The New Environment form will come up. Complete the Environment Name and Region fields.<br>
+![](https://v8k3f3n4.rocketcdn.me/wp-content/uploads/2018/06/061118_1544_CommonDataS4.png)<br>
+4. Click Create Environment. This process can take a while.<br>
+# Working with a New Common Data Service (CDS) Entity
+The CDS provides the ability to create and work with existing entities. An entity is like a table, and this is where you will be able to create fields, mappings, and business rules. An entity will be used when working with Power Apps projects.
+
+To create a new CDS Entity, follow the below steps:<br>
+1. <a href="https://make.powerapps.com/environments/">Sign in here</a>.<br>
+
+2. If you want to work with a new entity, click Common Data Service > Entities > New Entity.<br>
+
+3. The New Entity form will come up. Add a Name, a Display Name, and a Description (Not required).<br>
+![](https://v8k3f3n4.rocketcdn.me/wp-content/uploads/2018/06/061118_1544_CommonDataS7.png)<br>
+
+4. Click next, and then you will be able to add new fields, relationships, keys, etc.<br>
+![](https://v8k3f3n4.rocketcdn.me/wp-content/uploads/2018/06/061118_1544_CommonDataS8.png)
+
