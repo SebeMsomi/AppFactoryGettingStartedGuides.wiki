@@ -1,5 +1,5 @@
 ## What is common data service in PowerApps?
-Common Data Service, abbreviated as CDS, is a data storage service. Like a database. You can use CDS to store data in the form of tables, which is called as Entities. Common Data Service (CDS) is a data storage system, like a database. CDS includes a set of base entities (tables).
+Common Data Service, abbreviated as CDS, is a data storage service. Like a database. You can use CDS to store data in the form of tables, which is called as Entities. 
 
 <b>CDS is the free database service that you can use in Power Apps to store and retrieve the data of your apps.</b><br>
 To access the CDS in PowerApps, you will find it under the Power Apps portal like below;<br><br>
@@ -22,7 +22,7 @@ You can extract data from CDS in many different ways, including:<br>
 ![](https://i2.wp.com/radacad.com/wp-content/uploads/2019/11/2019-11-15_12h20_39.png?resize=768%2C236&ssl=1)
 
 # Common Data Service Setup Procedures
-1. Sign in on PowerApps<br>
+1. Sign in on <a href="https://make.powerapps.com/environments/Default-d63618bb-c84a-4ab2-aae8-2b5d8b091ec5/home?utm_source=PAMarketing&utm_medium=header&utm_campaign=signin" >PowerApps</a><br>
 2. Create a New CDS Environment, click Environments > New Environment.<br>
  ![](https://v8k3f3n4.rocketcdn.me/wp-content/uploads/2018/06/061118_1544_CommonDataS3.png)<br>
 3. The New Environment form will come up. Complete the Environment Name and Region fields.<br>
