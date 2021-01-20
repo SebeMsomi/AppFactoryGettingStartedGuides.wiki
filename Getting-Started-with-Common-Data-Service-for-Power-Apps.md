@@ -40,5 +40,8 @@ To create a new CDS Entity, follow the below steps:<br>
 ![](https://v8k3f3n4.rocketcdn.me/wp-content/uploads/2018/06/061118_1544_CommonDataS7.png)<br>
 
 4. Click next, and then you will be able to add new fields, relationships, keys, etc.<br>
-![](https://v8k3f3n4.rocketcdn.me/wp-content/uploads/2018/06/061118_1544_CommonDataS8.png)
+![](https://v8k3f3n4.rocketcdn.me/wp-content/uploads/2018/06/061118_1544_CommonDataS8.png)<br>
+
+# Example of app connected on CDS
+<a href = "https://apps.powerapps.com/play/9a444596-a859-463c-b94d-193bf6507394?tenantId=d63618bb-c84a-4ab2-aae8-2b5d8b091ec5&source=portal&screenColor=rgba(0%2C%20176%2C%20240%2C%201)"> click here</a>
 
